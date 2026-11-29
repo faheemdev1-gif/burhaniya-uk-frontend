@@ -1,0 +1,6 @@
+BURHANIYA UK 2.4.0 — CONDITIONAL GIFT AID
+
+Read GIFT-AID-UPDATE.md first. Update BOTH repositories.
+Preserve .env, .env.local, data and Git folders.
+No new database, account reset or SQLite migration is needed.
+The charity must confirm HMRC recognition before ENABLE_GIFT_AID=true is set.

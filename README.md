@@ -1,3 +1,7 @@
+# Gift Aid update — version 2.4.0
+
+Read **GIFT-AID-UPDATE.md** for the conditional donor form and deployment instructions. Both frontend and backend must be updated together. No database migration or administrator reset is required.
+
 # Version 2.2.0 — donation page and on-page Stripe payments
 
 Read **DONATION-PAGE-UPDATE.md** first. Update both applications and add the matching STRIPE_PUBLISHABLE_KEY to the backend environment. The donation page now follows the supplied reference, with independent donation photographs, donor/address fields and Stripe card entry directly on the page. Existing accounts and CMS content are preserved.
